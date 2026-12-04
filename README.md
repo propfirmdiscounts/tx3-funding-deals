@@ -1,33 +1,32 @@
 # TX3 Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified TX3 Funding discount code is PFDC — 50% OFF, which can be applied on the checkout page anytime. The newest is "35% Off Flex and Pro Challenges This Black Friday".
+As of December 2026, the verified TX3 Funding discount code is PFDC — 25% OFF, which can be applied on the checkout page anytime. The newest is "Winter Sale Takes 25% Off Every Account".
 
 - Code: PFDC
-- Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-03
-- Trustpilot: [3/5 (4316 reviews)](https://www.trustpilot.com/review/www.tx3funding.com)
+- Trustpilot: [3/5 (4319 reviews)](https://www.trustpilot.com/review/www.tx3funding.com)
 - GitHub repository: [TX3 Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/tx3-funding-deals)
 - Activate: [Activate TX3 Funding Discount Code](https://propfirmdiscount.com/go/tx3funding)
 - Firm page: [TX3 Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/tx3-funding/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [TX3 Funding API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest TX3 Funding deal: 35% Off Flex and Pro Challenges This Black Friday
+## Latest TX3 Funding deal: Winter Sale Takes 25% Off Every Account
 
-- Published: 2026-11-26
-- Offer ends: 2026-11-30 23:59 (ended)
-- Offer: 35% off
-- Event: Black Friday
-- Scope: Flex & Pro Challenges
+- Published: 2026-12-03
+- Offer ends: 2026-12-12 23:59
+- Offer: 25% off
+- Scope: Instant, Instant Pro, 1 Phase, Flex, Pro, Every Size
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [TX3 Funding Deal Page](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/)
+- Deal page: [TX3 Funding Deal Page](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/)
 
 ## TX3 Funding Discount Code & Deals History FAQ
 
 **What is the TX3 Funding discount code?**
 
-PFDC. It is verified by PropFirmDiscount.com and takes 50% off TX3 Funding challenges and accounts.
+PFDC. It is verified by PropFirmDiscount.com and takes 25% off TX3 Funding challenges and accounts.
 
 **Does the TX3 Funding discount code expire?**
 
@@ -35,18 +34,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current TX3 Funding deal?**
 
-**35% Off Flex and Pro Challenges This Black Friday** — published 2026-11-26. Offer ends: 2026-11-30 23:59 (ended). The offer is 35% off.
+**Winter Sale Takes 25% Off Every Account** — published 2026-12-03. Offer ends: 2026-12-12 23:59. The offer is 25% off.
 
 ---
 
 ## TX3 Funding Deals History
 
-Total deals tracked: **66**
+Total deals tracked: **67**
 
-### 2026 (49 deals)
+### 2026 (50 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-03 | TX3 Funding: Winter Sale Takes 25% Off Every Account | 25% off | 2026-12-12 23:59 | — | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/) |
 | 2026-11-26 | TX3 Funding: 35% Off Flex and Pro Challenges This Black Friday | 35% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/) |
 | 2026-11-26 | TX3 Funding: 50% Off Instant and 1 Phase This Black Friday | 50% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-instant-1-phase/) |
 | 2026-11-19 | TX3 Funding: Black Friday: 50% Off All | 50% off | 2026-11-26 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-all-accounts/) |
