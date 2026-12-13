@@ -16,7 +16,7 @@ As of December 2026, the verified TX3 Funding discount code is PFDC — 25% OFF,
 ## Latest TX3 Funding deal: Winter Sale Takes 25% Off Every Account
 
 - Published: 2026-12-03
-- Offer ends: 2026-12-12 23:59
+- Offer ends: 2026-12-12 23:59 (ended)
 - Offer: 25% off
 - Scope: Instant, Instant Pro, 1 Phase, Flex, Pro, Every Size
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -34,7 +34,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current TX3 Funding deal?**
 
-**Winter Sale Takes 25% Off Every Account** — published 2026-12-03. Offer ends: 2026-12-12 23:59. The offer is 25% off.
+**Winter Sale Takes 25% Off Every Account** — published 2026-12-03. Offer ends: 2026-12-12 23:59 (ended). The offer is 25% off.
 
 ---
 
@@ -46,7 +46,7 @@ Total deals tracked: **67**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-03 | TX3 Funding: Winter Sale Takes 25% Off Every Account | 25% off | 2026-12-12 23:59 | — | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/) |
+| 2026-12-03 | TX3 Funding: Winter Sale Takes 25% Off Every Account | 25% off | 2026-12-12 23:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/) |
 | 2026-11-26 | TX3 Funding: 35% Off Flex and Pro Challenges This Black Friday | 35% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/) |
 | 2026-11-26 | TX3 Funding: 50% Off Instant and 1 Phase This Black Friday | 50% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-instant-1-phase/) |
 | 2026-11-19 | TX3 Funding: Black Friday: 50% Off All | 50% off | 2026-11-26 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-all-accounts/) |
