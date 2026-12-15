@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13845,
+    "title": "TX3mas Day 1 Spotlight",
+    "offer_type": "coupon",
+    "discount_value": "35%",
+    "scope": [
+      "Every Account; Day 1 Spotlight 1 Phase Challenges"
+    ],
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-25",
+    "event": "Christmas",
+    "last_verified": "2026-12-14",
+    "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/",
+    "prop_firm": "TX3 Funding",
+    "prop_firm_slug": "tx3-funding",
+    "standing_code": "PFDC",
+    "standing_discount": "25%",
+    "activation_link": "https://propfirmdiscount.com/go/tx3funding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/tx3-funding/"
+  },
+  {
     "deal_id": 13580,
     "title": "Winter Sale Takes 25% Off Every Account",
     "offer_type": "coupon",
