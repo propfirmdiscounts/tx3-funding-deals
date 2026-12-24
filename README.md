@@ -10,7 +10,7 @@ As of December 2026, the verified TX3 Funding discount code is PFDC — 25% OFF,
 - Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-14
-- Trustpilot: [3/5 (4295 reviews)](https://www.trustpilot.com/review/www.tx3funding.com)
+- Trustpilot: [2.9/5 (4295 reviews)](https://www.trustpilot.com/review/www.tx3funding.com)
 - GitHub repository: [TX3 Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/tx3-funding-deals)
 - Activate: [Activate TX3 Funding Discount Code](https://propfirmdiscount.com/go/tx3funding)
 - Firm page: [TX3 Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/tx3-funding/)
