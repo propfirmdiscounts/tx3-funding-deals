@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14248,
+    "title": "Hello 2027, 27% Off Every Account",
+    "offer_type": "coupon",
+    "discount_value": "27%",
+    "scope": [
+      "Every Account"
+    ],
+    "date_published": "2026-12-26",
+    "date_exp": "2027-01-01",
+    "event": "New Year's Eve",
+    "last_verified": "2026-12-26",
+    "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/",
+    "prop_firm": "TX3 Funding",
+    "prop_firm_slug": "tx3-funding",
+    "standing_code": "PFDC",
+    "standing_discount": "25%",
+    "activation_link": "https://propfirmdiscount.com/go/tx3funding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/tx3-funding/"
+  },
+  {
     "deal_id": 13845,
     "title": "TX3mas Day 1 Spotlight",
     "offer_type": "coupon",
