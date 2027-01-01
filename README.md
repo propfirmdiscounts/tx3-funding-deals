@@ -1,6 +1,6 @@
 # TX3 Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified TX3 Funding discount code is PFDC — 25% OFF, which can be applied on the checkout page anytime. The newest is "Hello 2027, 27% Off Every Account".
+As of January 2027, the verified TX3 Funding discount code is PFDC — 25% OFF, which can be applied on the checkout page anytime. The newest is "Hello 2027, 27% Off Every Account".
 
 > TX3 Funding spans Forex/CFD and futures, and this profile organises its company information, contact details, trader reviews and regular fees by market, account type and size. Instant Standard, Instant Pro, 1 Phase and 2 Phase Flex and Pro evaluations sit alongside futures Instant, Core and Prestige accounts, with per-plan profit target, drawdown, consistency, profit split and payout rules to compare before entering. Current deals and discount codes are listed on the separate TX3 Funding deals page.
 >
