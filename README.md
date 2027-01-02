@@ -20,7 +20,7 @@ As of January 2027, the verified TX3 Funding discount code is PFDC — 25% OFF, 
 ## Latest TX3 Funding deal: Hello 2027, 27% Off Every Account
 
 - Published: 2026-12-26
-- Offer ends: 2027-01-01
+- Offer ends: 2027-01-01 (ended)
 - Offer: 27% off
 - Event: New Year's Eve
 - Scope: Every Account
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current TX3 Funding deal?**
 
-**Hello 2027, 27% Off Every Account** — published 2026-12-26. Offer ends: 2027-01-01. The offer is 27% off.
+**Hello 2027, 27% Off Every Account** — published 2026-12-26. Offer ends: 2027-01-01 (ended). The offer is 27% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **69**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-26 | TX3 Funding: Hello 2027, 27% Off Every Account | 27% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/) |
+| 2026-12-26 | TX3 Funding: Hello 2027, 27% Off Every Account | 27% off | 2027-01-01 (ended) | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/) |
 | 2026-12-14 | TX3 Funding: TX3mas Day 1 Spotlight | 35% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/) |
 | 2026-12-03 | TX3 Funding: Winter Sale Takes 25% Off Every Account | 25% off | 2026-12-12 23:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-winter-sale-25-off-every-account/) |
 | 2026-11-26 | TX3 Funding: 35% Off Flex and Pro Challenges This Black Friday | 35% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/) |
